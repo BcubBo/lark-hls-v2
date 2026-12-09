@@ -1,0 +1,7 @@
+name: lark-hls-v2
+version: "2.0.10.1"
+description: "Feishu/Lark CardKit v2.0 streaming cards for Hermes Agent — real-time AI response display with typing effect, tool panels, reasoning, and more"
+author: Aowen-Nowor (original), fork v2 by Amaterasu
+kind: standalone
+provides_hooks:
+  - pre_gateway_dispatch
